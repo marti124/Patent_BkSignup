@@ -29,6 +29,7 @@ body {
 }
 .wrap { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
 
+.banner { display: block; width: 100%; height: auto; margin: 0 0 1.75rem; border-bottom: 3px solid var(--navy); }
 .eyebrow { color: var(--ink-soft); font-size: 0.98rem; margin: 0 0 0.4rem; }
 h1 {
   font-size: clamp(1.9rem, 6vw, 2.6rem);
@@ -92,6 +93,11 @@ footer em { display: block; margin-bottom: 0.5rem; font-style: italic; }
 </head>
 <body>
 <div class="wrap">
+
+<picture>
+  <source media="(max-width: 600px)" srcset="banner.jpg" width="1600" height="1290">
+  <img class="banner" src="banner_wide.jpg" width="2000" height="672" alt="The Last Human Driver: How Federal Rules Unconstitutionally Block the Affordable New Trucks and Cars That Would Make Self-Driving a Losing Bet. A robot drives a white truck on the open road; a man in a blue truck waits behind a gate with a padlock that reads Federal Rules Since 1970.">
+</picture>
 
   <p class="eyebrow">The Last Human Driver</p>
   <h1>Foreword</h1>
